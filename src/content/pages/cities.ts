@@ -19,7 +19,7 @@ export const cityPages: PageDoc[] = [
     area: "Agadir",
     title: "Carports, parasols et stores à Agadir | Terrastore",
     description:
-      "Terrastore intervient à Agadir, dans le Souss-Massa, pour les carports, parasols, stores et pergolas. Le siège est à Cité Lagouira. L’étude se fait sur le lieu du projet.",
+      "Carports, parasols, stores et pergolas à Agadir et dans le Souss-Massa. Siège à Cité Lagouira ; étude sur le lieu du projet, selon le soleil et l’air marin.",
     h1: "Protection solaire à Agadir",
     eyebrow: "Souss",
     lede: "Terrastore intervient à Agadir pour les villas, les terrasses et les lieux d’hospitalité. Le littoral change les priorités : soleil long, air marin, et vent qui traverse les parcelles ouvertes.",
@@ -118,7 +118,7 @@ export const cityPages: PageDoc[] = [
     area: "Casablanca",
     title: "Carports et stores à Casablanca | Terrastore",
     description:
-      "Terrastore intervient à Casablanca pour carports de villas, terrasses commerciales et bureaux. Exposition atlantique, sans adresse d’agence inventée.",
+      "Carports de villas, stores de façades vitrées et terrasses commerciales à Casablanca. Étude sur place, selon l’exposition atlantique et l’usage.",
     h1: "Carports et terrasses à Casablanca",
     eyebrow: "Métropole",
     lede: "Terrastore intervient à Casablanca sur les villas, les bureaux et les terrasses commerciales. La ville mêle un soleil net et une humidité atlantique : les stationnements ouverts et les façades vitrées sont les deux sujets les plus fréquents.",
@@ -167,7 +167,7 @@ export const cityPages: PageDoc[] = [
     area: "Rabat",
     title: "Stores et pergolas à Rabat | Terrastore",
     description:
-      "Terrastore intervient à Rabat pour les villas, les terrasses et les projets professionnels. Climat atlantique tempéré : l’extérieur sert longtemps si l’ombre est juste.",
+      "Stores, pergolas et ombrage à Rabat pour villas, terrasses et projets professionnels. Climat atlantique doux : bien ombrée, la terrasse sert longtemps.",
     h1: "Terrasses et villas à Rabat",
     eyebrow: "Atlantique",
     lede: "Terrastore intervient à Rabat et dans sa région pour des maisons et des projets professionnels. L’été y est chaud sans atteindre les excès de l’intérieur des terres, et l’hiver reste assez doux pour qu’une terrasse couverte serve au-delà de la belle saison.",

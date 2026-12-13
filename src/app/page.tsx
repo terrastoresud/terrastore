@@ -13,7 +13,7 @@ import { frTypo } from "@/lib/typography";
 export const metadata: Metadata = pageMetadata({
   title: "Carports, parasols et stores sur mesure au Maroc | Terrastore",
   description:
-    "Terrastore, siège à Agadir, étudie, configure et installe des carports aluminium, des parasols, des stores et des pergolas pour les maisons et les projets professionnels, partout au Maroc.",
+    "Carports, abris voiture, parasols, stores, pergolas et voiles d’ombrage sur mesure au Maroc. Étude et pose par Terrastore, basé à Agadir.",
   path: "/",
 });
 
@@ -284,7 +284,7 @@ export default function HomePage() {
             Intervention partout au Maroc
           </h2>
           <p className="mt-4 max-w-[62ch] leading-8 text-muted">
-            Les projets sont étudiés sur l’ensemble du pays. Agadir, Marrakech, Casablanca, Rabat, Tanger et Essaouira reviennent souvent, chacun avec son exposition. Ces pages décrivent un contexte. Elles n’ouvrent pas une agence.
+            Les projets sont étudiés sur l’ensemble du pays. Agadir, Marrakech, Casablanca, Rabat, Tanger et Essaouira reviennent souvent, chacun avec son exposition : soleil long dans les terres, air marin et vent sur la côte. Ces pages décrivent le contexte local ; elles ne signalent pas une agence sur place.
           </p>
           <ul className="mt-4 flex flex-wrap gap-x-5">
             {cities.map((city) => (

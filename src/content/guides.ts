@@ -371,8 +371,8 @@ export const guides: GuideDoc[] = [
   },
   {
     slug: "prix-dun-carport-au-maroc",
-    title: "Quels éléments font varier le prix d’un carport au Maroc | Terrastore",
-    description: "Ce qui fait varier le prix d’un carport au Maroc : places, portée, appui, sol, couverture, finition. Aucun barème inventé.",
+    title: "Prix d’un carport au Maroc : ce qui le fait varier | Terrastore",
+    description: "Prix d’un carport au Maroc : nombre de places, portée, appui, sol, couverture et finition. Les postes qui font varier le devis, sans barème générique.",
     h1: "Quels éléments font varier le prix d’un carport au Maroc ?",
     lede: "Il n’existe pas de prix utile au mètre sans projet. Le montant suit des postes que l’on peut nommer avant même d’avoir un chiffre.",
     primaryQuery: "prix carport Maroc",

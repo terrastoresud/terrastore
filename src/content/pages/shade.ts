@@ -216,7 +216,7 @@ export const shadePages: PageDoc[] = [
     kind: "product",
     title: "Abri voiture sur mesure au Maroc | Terrastore",
     description:
-      "Abri voiture sur mesure au Maroc : ombrière parking en console, PVC anti-UV. Villa, entreprise, hôtel. Devis Terrastore.",
+      "Abri voiture sur mesure au Maroc : ombrière en console, acier thermolaqué et PVC anti-UV, sans poteau devant les portières. Villa, entreprise, hôtel.",
     h1: "Abri voiture sur mesure au Maroc",
     eyebrow: "Carports",
     lede: "Un abri voiture en console protège du soleil et de la pluie sans poteau devant les portières. Structure acier thermolaquée, couverture PVC : de la place unique de villa à l’ombrière parking d’entreprise.",

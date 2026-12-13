@@ -9,7 +9,7 @@ export const storePages: PageDoc[] = [
     kind: "hub",
     title: "Stores sur mesure au Maroc | Terrastore",
     description:
-      "Stores extérieurs et intérieurs au Maroc : store banne, store ZIP, enrouleur, vénitien, jour et nuit. Terrastore sépare les usages avant de proposer un système.",
+      "Stores sur mesure au Maroc : store banne, store ZIP et store enrouleur extérieur dehors ; enrouleur, vénitien et jour et nuit dedans. Le store suit l’usage.",
     h1: "Stores sur mesure au Maroc",
     eyebrow: "Extérieur et intérieur",
     lede: "Le mot store recouvre des ouvrages qui ne résolvent pas le même problème. Dehors, on coupe le soleil sur une terrasse ou devant un vitrage. Dedans, on dose la lumière, l’éblouissement et le vis-à-vis. Mélanger les deux dans un seul catalogue embrouille le choix.",
@@ -34,12 +34,14 @@ export const storePages: PageDoc[] = [
       { href: "/stores-exterieurs", label: "Stores extérieurs", text: "Terrasse et vitrage, avant d’entrer dans la pièce." },
       { href: "/store-banne", label: "Store banne", text: "Projection depuis la façade." },
       { href: "/store-zip", label: "Store ZIP", text: "Protection verticale guidée." },
+      { href: "/store-enrouleur-exterieur", label: "Store enrouleur extérieur", text: "Toile guidée devant la baie, pour les sites abrités." },
       { href: "/stores-interieurs", label: "Stores intérieurs", text: "Lumière, éblouissement, intimité." },
       { href: "/conseils/store-banne-ou-store-zip", label: "Banne ou ZIP", text: "Le critère de l’orientation et du vent." },
     ],
     faqs: [
       { question: "Store banne ou store ZIP ?", answer: "Le banne se déploie à l’horizontale au-dessus d’une terrasse. Le ZIP descend à la verticale devant un vitrage, une pergola ou un côté exposé. L’un ombre le sol de la terrasse, l’autre coupe le soleil rasant et peut limiter le vis-à-vis." },
       { question: "Store intérieur ou extérieur ?", answer: "L’extérieur arrête le rayonnement avant la vitre : la pièce chauffe moins. L’intérieur règle la lumière une fois qu’elle est entrée, et traite l’intimité. Les deux se complètent souvent sur une grande baie." },
+      { question: "Quel store extérieur pour une baie qui chauffe ?", answer: "Sur un site abrité, le store enrouleur extérieur arrête la chaleur avant la vitre et garde la vue à travers une toile screen. Si la baie est exposée au vent, le store ZIP tient mieux la toile dans ses coulisses. Si c’est la terrasse devant la baie qu’il faut ombrer, le store banne projette l’ombre depuis la façade." },
       { question: "Motorisation ou manœuvre manuelle ?", answer: "La motorisation se justifie sur une grande largeur, un usage fréquent, ou un store difficile d’accès. Elle n’est pas automatique sur tous les systèmes. On la retient selon le modèle et l’alimentation disponible en façade ou en tableau." },
     ],
     sections: [
@@ -77,7 +79,7 @@ export const storePages: PageDoc[] = [
     kind: "product",
     title: "Stores extérieurs au Maroc | Terrastore",
     description:
-      "Store extérieur au Maroc : store banne de terrasse et store vertical ZIP. Terrastore distingue projection horizontale et protection de vitrage.",
+      "Stores extérieurs au Maroc : store banne, store ZIP et store enrouleur extérieur. Ombrer la terrasse ou protéger la baie, selon l’exposition et le vent.",
     h1: "Stores extérieurs au Maroc",
     eyebrow: "Façade",
     lede: "Un store extérieur intercepte le soleil avant qu’il ne chauffe la baie ou la terrasse. Trois familles suffisent à décider : la projection horizontale du store banne, la descente verrouillée du store ZIP et la descente guidée du store enrouleur extérieur.",
@@ -92,11 +94,14 @@ export const storePages: PageDoc[] = [
     related: [
       { href: "/store-banne", label: "Store banne", text: "Couvrir la terrasse depuis le mur." },
       { href: "/store-zip", label: "Store ZIP", text: "Fermer un côté ou un vitrage." },
+      { href: "/store-enrouleur-exterieur", label: "Store enrouleur extérieur", text: "Toile guidée devant la baie, pour les sites abrités." },
       { href: "/conseils/store-banne-ou-store-zip", label: "Comparer banne et ZIP", text: "Soleil haut, soleil bas, vent." },
     ],
     faqs: [
       { question: "Le store extérieur suffit-il sans store intérieur ?", answer: "Souvent pour la chaleur. Moins pour l’intimité nocturne ou l’éblouissement résiduel. On le dit pièce par pièce." },
       { question: "Peut-on motoriser un store extérieur ?", answer: "Selon le système retenu et l’arrivée électrique en façade. Ce n’est pas une option à ajouter en silence après la pose si le câble n’a pas été prévu." },
+      { question: "Quel store extérieur choisir face au vent ?", answer: "Le store banne se replie quand le vent monte : sa toile sortie offre une grande prise. Le store ZIP, verrouillé dans ses coulisses, est le plus tenu des stores guidés. Le store enrouleur à coulisses ou à câbles convient aux sites abrités, à condition de le remonter quand le vent se lève. La tenue réelle dépend du système retenu après relevé." },
+      { question: "Que préparer avant de demander une étude ?", answer: "Une photo de face et une de biais, la largeur approximative de la baie ou de la façade, l’orientation et la ville. Le type de store, la toile et la manœuvre se confirment au relevé." },
     ],
     sections: [
       {
@@ -225,7 +230,7 @@ export const storePages: PageDoc[] = [
     kind: "product",
     title: "Store ZIP au Maroc | Terrastore",
     description:
-      "Store ZIP et store vertical extérieur au Maroc : vitrages, pergolas et terrasses exposées au soleil rasant. Guidage latéral, sans classe de vent inventée.",
+      "Store ZIP au Maroc : store vertical extérieur à toile verrouillée dans ses coulisses, pour baies vitrées, pergolas et terrasses exposées au soleil rasant.",
     h1: "Store ZIP au Maroc",
     eyebrow: "Protection verticale",
     lede: "Le store ZIP descend entre deux guides. La toile reste tenue sur les côtés, devant un vitrage, entre les poteaux d’une pergola ou sur un pignon exposé. Il traite le soleil bas et, selon la toile, une part du vis-à-vis.",
@@ -608,11 +613,13 @@ export const storePages: PageDoc[] = [
     related: [
       { href: "/conseils/choisir-un-store-interieur", label: "Choisir selon la pièce", text: "Chambre, séjour, bureau, salle de réunion." },
       { href: "/stores-exterieurs", label: "Stores extérieurs", text: "Quand il faut arrêter la chaleur avant la vitre." },
+      { href: "/store-enrouleur-exterieur", label: "Store enrouleur extérieur", text: "Toile screen devant la baie : la chaleur reste dehors, la vue reste." },
       { href: "/professionnels", label: "Bureaux et hôtels", text: "Répéter une solution sur plusieurs baies." },
     ],
     faqs: [
       { question: "Enrouleur, vénitien ou jour et nuit ?", answer: "L’enrouleur couvre la baie d’un seul geste, en toile tamisante ou plus occultante. Le vénitien oriente les lames et garde une vue filtrée. Le jour et nuit alterne des bandes plus ouvertes et plus fermées pour moduler sans changer de store." },
       { question: "Occultant ou tamisant ?", answer: "Occultant pour dormir ou projeter. Tamisant pour travailler à la lumière du jour sans reflet. Une même villa mélange souvent les deux, pièce par pièce." },
+      { question: "Un store intérieur suffit-il contre la chaleur ?", answer: "Rarement sur une baie plein sud ou ouest : le rayonnement est déjà entré quand il atteint la toile. On regarde d’abord un store extérieur — enrouleur ou ZIP — puis un store intérieur pour la nuit, l’éblouissement et l’intimité." },
       { question: "Motorisé à l’intérieur ?", answer: "Utile sur une grande hauteur, une imposte difficile, ou un ensemble de baies que l’on veut commander ensemble. Seulement si le système retenu le prévoit et si l’alimentation est prévue." },
     ],
     sections: [

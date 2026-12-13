@@ -8,10 +8,10 @@ export const secondaryPages: PageDoc[] = [
     kind: "hub",
     title: "Solutions d’ombrage sur mesure au Maroc | Terrastore",
     description:
-      "Carports, parasols, stores et pergolas au Maroc. Terrastore oriente chaque projet selon l’exposition, l’usage et l’architecture existante.",
+      "Carports, abris voiture, parasols, stores, pergolas et voiles d’ombrage au Maroc. Terrastore oriente chaque projet selon l’exposition, l’usage et le lieu.",
     h1: "Solutions d’ombrage et d’aménagement extérieur",
     eyebrow: "Terrastore",
-    lede: "Carport, parasol, store ou pergola : le bon ouvrage est celui qui répond au soleil, au vent et à l’usage du lieu. Cette page sert à s’orienter. Le détail est sur chaque solution.",
+    lede: "Carport, parasol, store, pergola ou voile : le bon ouvrage est celui qui répond au soleil, au vent et à l’usage du lieu. Partez de la situation ci-dessous ; chaque cas renvoie à la page qui le détaille.",
     primaryQuery: "protection solaire Maroc",
     serviceType: "Protection solaire",
     ctaTitle: "Décrire le lieu avant le produit",
@@ -37,7 +37,8 @@ export const secondaryPages: PageDoc[] = [
               { title: "Un parking d’entreprise ou d’hôtel à ombrer", text: "L’abri voiture module les places sans poteau devant les portières." },
               { title: "La table ou le salon manque d’ombre mobile", text: "On compare parasol central et parasol déporté." },
               { title: "La terrasse est collée à la façade", text: "Le store banne part du mur et dégage le sol." },
-              { title: "Le soleil rase la baie", text: "Le store ZIP descend devant le vitrage." },
+              { title: "Le soleil rase une baie exposée au vent", text: "Le store ZIP descend devant le vitrage, toile verrouillée dans ses coulisses." },
+              { title: "La baie chauffe, le site est abrité", text: "Le store enrouleur extérieur arrête la chaleur avant la vitre et garde la vue." },
               { title: "La terrasse doit rester habitable toute la saison", text: "La pergola structure l’espace ; la toile rétractable s’étudie si l’on veut pouvoir rouvrir le ciel." },
               { title: "Une cour ou un rooftop demande une ombre légère", text: "La voile d’ombrage tend une toile entre des points hauts, sans poteau au centre." },
               { title: "La pièce éblouit", text: "Le store intérieur règle la lumière déjà entrée." },
@@ -75,6 +76,8 @@ export const secondaryPages: PageDoc[] = [
     faqs: [
       { question: "Adossée ou autoportante ?", answer: "Adossée si la terrasse longe un mur capable de recevoir l’ouvrage. Autoportante si elle est au milieu du jardin, au bord d’une piscine éloignée de la façade, ou si le mur ne doit pas porter. Le relevé tranche." },
       { question: "La pergola est-elle étanche comme une pièce ?", answer: "Les lames fermées orientent l’eau vers les chéneaux lorsque le système est conçu pour cela. Ce n’est pas une véranda fermée. L’usage sous la pluie s’étudie avec le profil et les raccordements, sans promesse d’étanchéité absolue." },
+      { question: "Peut-on fermer les côtés de la pergola ?", answer: "Oui, lorsque les poteaux offrent un tableau propre : des stores ZIP descendent entre les montants aux heures exposées et remontent le reste du temps. La hauteur sous poutre et le passage store relevé se vérifient au relevé." },
+      { question: "Quelles informations préparer ?", answer: "La ville, l’orientation, une largeur et une profondeur approximatives de la terrasse, et une photo de la façade ou du jardin. Le mode d’appui, les sections et les raccordements se confirment au relevé." },
       { question: "Peut-elle servir de carport ?", answer: "Une pergola dimensionnée pour des personnes assises n’est pas automatiquement un abri parking. Hauteur de passage, manœuvre et chocs de portières diffèrent. Le stationnement se traite sur les pages carport ou abri voiture." },
     ],
     sections: [
@@ -113,7 +116,7 @@ export const secondaryPages: PageDoc[] = [
     kind: "product",
     title: "Pergola à couverture rétractable au Maroc | Terrastore",
     description:
-      "Couverture textile rétractable au Maroc : ouvrir ou refermer le ciel d’une terrasse. Terrastore la compare à la pergola à lames, sans fiche technique inventée.",
+      "Pergola à toile rétractable au Maroc : couvrir la terrasse aux heures chaudes, rendre le ciel le soir ou en hiver. Comparée à la pergola à lames, étudiée sur place.",
     h1: "Couverture rétractable pour terrasse",
     eyebrow: "Toile",
     lede: "Une pergola à toile rétractable couvre la terrasse quand on la déploie et rend le ciel quand on la replie. Elle sert les lieux où l’on veut les deux, selon l’heure et la saison. Le système exact — toile, guidage, motorisation — se confirme au moment de l’étude.",
@@ -123,7 +126,7 @@ export const secondaryPages: PageDoc[] = [
     ctaHref: "/contact?projectType=pergola",
     heroContactLinks: true,
     ctaTitle: "Dire si le ciel doit se rouvrir",
-    ctaText: "Si la terrasse doit tantôt être couverte, tantôt entièrement ouverte, décrivez cet usage.",
+    ctaText: "Décrivez l’usage — terrasse tantôt couverte, tantôt ouverte —, avec la ville, une largeur et une profondeur approximatives et une photo.",
     breadcrumbs: [solutions, { name: "Couverture rétractable", href: "/pergola-retractable" }],
     related: [
       { href: "/pergola-bioclimatique", label: "Pergola bioclimatique", text: "Lames plutôt que toile." },
@@ -133,6 +136,8 @@ export const secondaryPages: PageDoc[] = [
     ],
     faqs: [
       { question: "Rétractable ou bioclimatique ?", answer: "La toile rétractable disparaît en grande partie une fois repliée. Les lames restent et s’orientent. On choisit la toile si l’ouverture du ciel est le critère principal, les lames si l’on veut doser lumière et pluie sans renoncer à la structure." },
+      { question: "Que faire quand le vent se lève ?", answer: "Replier la toile. Une couverture textile déployée prend le vent : on la rentre avant les rafales, à la main ou par la motorisation si elle est prévue sur le système retenu. Sur un site très exposé, la pergola à lames se discute aussi." },
+      { question: "Peut-on fermer les côtés ?", answer: "Selon la structure, les côtés peuvent recevoir des stores ZIP qui descendent entre les poteaux aux heures exposées. On vérifie les tableaux et la hauteur sous poutre au relevé." },
       { question: "Est-ce un store banne ?", answer: "Non. Le store banne est porté par la façade et ses bras. La couverture rétractable s’inscrit dans une structure de pergola, avec des guides. Le vent et l’eau ne se gèrent pas de la même façon." },
     ],
     sections: [
@@ -144,7 +149,7 @@ export const secondaryPages: PageDoc[] = [
           {
             type: "paragraphs",
             items: [
-              ["Une terrasse de soirée, un toit que l’on veut libre en hiver, un restaurant qui ouvre le ciel dès que la chaleur tombe : la rétractation sert ces usages. Elle demande une structure — poteaux, poutres, guides — et une toilette de la toile : tension, évacuation, repli par vent."],
+              ["Une terrasse de soirée, un toit que l’on veut libre en hiver, un restaurant qui ouvre le ciel dès que la chaleur tombe : la rétractation sert ces usages. Elle demande une structure — poteaux, poutres, guides — et une toile bien réglée : tension, évacuation de l’eau, repli par vent."],
               ["Terrastore n’affiche pas de portée maximale ni de classement de vent. Ces données suivent le système retenu après relevé. Le guide ", { href: "/conseils/pergola-bioclimatique-ou-retractable", label: "bioclimatique ou rétractable" }, " aide à formuler le besoin avant cette étape."],
             ],
           },
@@ -428,7 +433,7 @@ export const secondaryPages: PageDoc[] = [
       "Terrastore accompagne architectes, hôtels, restaurants et entreprises sur les ouvrages d’ombrage au Maroc : étude, dimensions, finitions et pose.",
     h1: "Ouvrages d’ombrage pour projets professionnels",
     eyebrow: "Maîtrise d’œuvre et exploitants",
-    lede: "Architectes, maîtres d’œuvre, promoteurs, entreprises et exploitants n’achètent pas un store : ils insèrent un ouvrage dans un chantier ou dans une terrasse qui doit rester en service. Le ton ici est celui du projet, pas celui du catalogue.",
+    lede: "Architectes, maîtres d’œuvre, promoteurs, entreprises et exploitants n’achètent pas un store : ils insèrent un ouvrage dans un chantier ou dans une terrasse qui doit rester en service. On parle donc cotes, supports, planning de pose et continuité d’exploitation avant de parler produit.",
     primaryQuery: "ombrage projet professionnel Maroc",
     imageId: "pro-project",
     serviceType: "Accompagnement de projet professionnel",
@@ -498,7 +503,7 @@ export const secondaryPages: PageDoc[] = [
       "Terrastore étudie et installe des carports, parasols, stores et pergolas sur mesure pour les projets résidentiels et professionnels au Maroc.",
     h1: "Terrastore, protection solaire au Maroc",
     eyebrow: "La maison",
-    lede: "Terrastore configure et installe des solutions d’ombrage et d’aménagement extérieur pour les maisons et les projets professionnels, sur l’ensemble du Maroc. La marque visible est Terrastore. La société est une SARL à associé unique, immatriculée au registre du commerce d’Agadir sous le numéro 58317. Le siège est à Cité Lagouira.",
+    lede: "Terrastore configure et installe des solutions d’ombrage et d’aménagement extérieur pour les maisons et les projets professionnels, sur l’ensemble du Maroc. L’entreprise est une SARL à associé unique, immatriculée au registre du commerce d’Agadir sous le numéro 58317, avec son siège à Cité Lagouira.",
     primaryQuery: "Terrastore Maroc",
     serviceType: "Protection solaire",
     ctaTitle: "Parler d’un projet",
