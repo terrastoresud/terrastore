@@ -32,8 +32,8 @@ export const siteConfig = {
   googleBusinessProfileUrl: null as string | null,
   openingHours: null as string[] | null,
   social: {
-    instagram: "https://www.instagram.com/terasstore_du_sud",
-    facebook: "https://www.facebook.com/Noureddine07",
+    instagram: "https://www.instagram.com/terrastore.ma/",
+    facebook: "https://www.facebook.com/profile.php?id=61597473212794",
     linkedin: null as string | null,
   },
   areaServed: "Maroc",
