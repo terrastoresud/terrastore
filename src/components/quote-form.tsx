@@ -27,6 +27,7 @@ const projetAliases: Record<string, (typeof projectTypes)[number]> = {
   "store-enrouleur-exterieur": "Store extérieur",
   "enrouleur-exterieur": "Store extérieur",
   "store-interieur": "Store intérieur",
+  professionnel: "Projet professionnel",
 };
 
 function resolveProjectType(raw: string | null): string {

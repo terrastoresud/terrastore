@@ -47,8 +47,8 @@ export function DocumentPage({ page, path }: { page: PageDoc; path: string }) {
   const ctaHref = page.ctaHref ?? "/contact";
   const ctaLabel = page.ctaLabel ?? "Demander une étude";
   const tel = page.heroContactLinks ? phoneHref() : null;
-  const service = page.serviceType.toLowerCase();
-  const article = /^(voile|pergola|couverture|toile|ombrière)/.test(service) ? "une" : "un";
+  const service = page.serviceType.charAt(0).toLowerCase() + page.serviceType.slice(1);
+  const article = /^(voile|pergola|couverture|toile|ombrière)/i.test(service) ? "une" : "un";
   const whatsapp = page.heroContactLinks
     ? whatsappHref(`Bonjour Terrastore, je souhaite un devis pour ${article} ${service}.`)
     : null;

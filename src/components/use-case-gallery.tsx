@@ -173,7 +173,7 @@ export function UseCaseGallery({
           <button
             key={item.imageId}
             type="button"
-            className="flex h-11 w-3 items-center justify-center"
+            className="flex h-11 w-6 items-center justify-center"
             onClick={() => scrollToSlide(index)}
             tabIndex={-1}
           >

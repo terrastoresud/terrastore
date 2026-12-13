@@ -148,6 +148,12 @@ h3,
   transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
+/* Linked icon wells (social links) keep a 44 px tap target. */
+a.icon-well {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
 a:hover > .icon-well,
 a:focus-visible > .icon-well,
 a.icon-well:hover,

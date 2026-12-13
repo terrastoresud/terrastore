@@ -44,7 +44,7 @@ export const solutionGroups: { title: string; links: NavLink[] }[] = [
     links: [
       { href: "/pergola-bioclimatique", label: "Pergola bioclimatique" },
       { href: "/pergola-retractable", label: "Couverture rétractable" },
-      { href: "/voile-ombrage", label: "Voile d'ombrage" },
+      { href: "/voile-ombrage", label: "Voile d’ombrage" },
     ],
   },
 ];
@@ -56,7 +56,7 @@ export const footerSolutions: NavLink[] = [
   { href: "/parasols", label: "Parasols" },
   { href: "/stores", label: "Stores" },
   { href: "/pergola-bioclimatique", label: "Pergolas" },
-  { href: "/voile-ombrage", label: "Voile d'ombrage" },
+  { href: "/voile-ombrage", label: "Voile d’ombrage" },
 ];
 
 export const footerGuides: NavLink[] = [

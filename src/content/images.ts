@@ -81,7 +81,7 @@ export type ImageAsset = {
   variant: ImageVariant;
 };
 
-const pending = "Schéma d'intention. La photographie de chantier remplacera ce visuel.";
+const pending = "Schéma d’intention. La photographie de chantier remplacera ce visuel.";
 
 export const images: Record<ImageId, ImageAsset> = {
   "home-hero": {
@@ -121,7 +121,7 @@ export const images: Record<ImageId, ImageAsset> = {
     width: 1024,
     height: 682,
     objectPosition: "center center",
-    caption: "Lames ouvertes au-dessus d'un salon et d'une table.",
+    caption: "Lames ouvertes au-dessus d’un salon et d’une table.",
     variant: "pergola",
   },
   "carport-hero": {
@@ -137,11 +137,11 @@ export const images: Record<ImageId, ImageAsset> = {
   "carport-detail": {
     id: "carport-detail",
     src: "/images/terrastore-carport-detail-rive.jpg",
-    alt: "Détail d'un carport aluminium : poteau, platine boulonnée, rive de toiture et descente d'eau.",
+    alt: "Détail d’un carport aluminium : poteau, platine boulonnée, rive de toiture et descente d’eau.",
     width: 1024,
     height: 682,
     objectPosition: "32% center",
-    caption: "Poteau, platine d'ancrage, rive et descente.",
+    caption: "Poteau, platine d’ancrage, rive et descente.",
     variant: "carport",
   },
   "carport-double": {
@@ -157,11 +157,11 @@ export const images: Record<ImageId, ImageAsset> = {
   "parasol-hero": {
     id: "parasol-hero",
     src: "/images/terrastore-parasol-terrasse.jpg",
-    alt: "Parasol carré à mât central, toile claire, au-dessus d'une table dressée sur une terrasse.",
+    alt: "Parasol carré à mât central, toile claire, au-dessus d’une table dressée sur une terrasse.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
-    caption: "Mât central au-dessus d'une table.",
+    caption: "Mât central au-dessus d’une table.",
     variant: "parasol",
   },
   "parasol-offset": {
@@ -177,7 +177,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "parasol-offset-base": {
     id: "parasol-offset-base",
     src: "/images/terrastore-parasol-deporte-pied.jpg",
-    alt: "Pied en croix d'un parasol déporté, manivelle et dalle de lest sur un platelage.",
+    alt: "Pied en croix d’un parasol déporté, manivelle et dalle de lest sur un platelage.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -187,7 +187,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "parasol-detail": {
     id: "parasol-detail",
     src: "/images/terrastore-parasol-ancrage.jpg",
-    alt: "Platine carrée d'un mât de parasol, boulonnée dans un dallage de pierre.",
+    alt: "Platine carrée d’un mât de parasol, boulonnée dans un dallage de pierre.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -197,7 +197,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "parasol-pro": {
     id: "parasol-pro",
     src: "/images/terrastore-parasol-terrasse-pro.jpg",
-    alt: "Rangée de grands parasols à mât central le long d'une terrasse de restaurant, passage de service dégagé.",
+    alt: "Rangée de grands parasols à mât central le long d’une terrasse de restaurant, passage de service dégagé.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -247,7 +247,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "store-zip-guide": {
     id: "store-zip-guide",
     src: "/images/terrastore-store-zip-coulisse.jpg",
-    alt: "Détail d'une coulisse latérale de store ZIP, toile maintenue dans le guide.",
+    alt: "Détail d’une coulisse latérale de store ZIP, toile maintenue dans le guide.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -257,11 +257,11 @@ export const images: Record<ImageId, ImageAsset> = {
   "store-zip-pergola": {
     id: "store-zip-pergola",
     src: "/images/terrastore-store-zip-pergola.jpg",
-    alt: "Stores verticaux en côté d'une terrasse couverte, un store baissé et le suivant relevé.",
+    alt: "Stores verticaux en côté d’une terrasse couverte, un store baissé et le suivant relevé.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
-    caption: "Côté de terrasse couverte : un store baissé, l'autre relevé.",
+    caption: "Côté de terrasse couverte : un store baissé, l’autre relevé.",
     variant: "zip",
   },
   "store-enrouleur-hero": {
@@ -351,13 +351,13 @@ export const images: Record<ImageId, ImageAsset> = {
     width: 1024,
     height: 682,
     objectPosition: "center center",
-    caption: "Lames au-dessus d'une salle à manger extérieure.",
+    caption: "Lames au-dessus d’une salle à manger extérieure.",
     variant: "pergola",
   },
   "pergola-bio-lames": {
     id: "pergola-bio-lames",
     src: "/images/terrastore-pergola-bio-lames.jpg",
-    alt: "Lames d'une pergola vues de dessous, profil aluminium et ciel entre les lames.",
+    alt: "Lames d’une pergola vues de dessous, profil aluminium et ciel entre les lames.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -367,7 +367,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "pergola-retractable": {
     id: "pergola-retractable",
     src: "/images/terrastore-pergola-retractable.jpg",
-    alt: "Couverture textile sur structure aluminium, toile déployée au-dessus d'une table et repliée en accordéon sur le côté.",
+    alt: "Couverture textile sur structure aluminium, toile déployée au-dessus d’une table et repliée en accordéon sur le côté.",
     width: 1024,
     height: 682,
     objectPosition: "center center",
@@ -387,7 +387,7 @@ export const images: Record<ImageId, ImageAsset> = {
   voile: {
     id: "voile",
     src: "/images/voile-ombrage/voile-ombrage-terrasse-restaurant-bord-mer.webp",
-    alt: "Voiles d'ombrage crème tendues au-dessus d'une terrasse de restaurant face à la mer, mâts anthracite et fixations inox.",
+    alt: "Voiles d’ombrage crème tendues au-dessus d’une terrasse de restaurant face à la mer, mâts anthracite et fixations inox.",
     width: 1280,
     height: 960,
     objectPosition: "center center",
@@ -397,7 +397,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-mats": {
     id: "voile-mats",
     src: "/images/voile-ombrage/voile-ombrage-terrasse-vue-dessus.webp",
-    alt: "Deux voiles d'ombrage triangulaires crème superposées vues du dessus sur une terrasse, ombres géométriques au sol.",
+    alt: "Deux voiles d’ombrage triangulaires crème superposées vues du dessus sur une terrasse, ombres géométriques au sol.",
     width: 664,
     height: 508,
     objectPosition: "center center",
@@ -407,7 +407,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-restaurant": {
     id: "voile-restaurant",
     src: "/images/voile-ombrage/voile-ombrage-terrasse-restaurant.webp",
-    alt: "Deux voiles d'ombrage triangulaires crème sur la terrasse d'un restaurant, mât noir et façades traditionnelles.",
+    alt: "Deux voiles d’ombrage triangulaires crème sur la terrasse d’un restaurant, mât noir et façades traditionnelles.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
@@ -417,27 +417,27 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-rooftop-riad": {
     id: "voile-rooftop-riad",
     src: "/images/voile-ombrage/voile-ombrage-rooftop-riad-marrakech.webp",
-    alt: "Voiles d'ombrage crème sur un rooftop de riad, salon bas et vue sur la médina et les montagnes.",
+    alt: "Voiles d’ombrage crème sur un rooftop de riad, salon bas et vue sur la médina et les montagnes.",
     width: 1448,
     height: 1086,
     objectPosition: "center 40%",
-    caption: "Rooftop de riad, salon à l'ombre.",
+    caption: "Rooftop de riad, salon à l’ombre.",
     variant: "voile",
   },
   "voile-villa": {
     id: "voile-villa",
     src: "/images/voile-ombrage/voile-ombrage-terrasse-villa.webp",
-    alt: "Deux voiles d'ombrage crème tendues sur la terrasse d'une villa, table de repas et poteaux acier noirs.",
+    alt: "Deux voiles d’ombrage crème tendues sur la terrasse d’une villa, table de repas et poteaux acier noirs.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
-    caption: "Villa — ombre sur l'espace repas.",
+    caption: "Villa — ombre sur l’espace repas.",
     variant: "voile",
   },
   "voile-lanternes": {
     id: "voile-lanternes",
     src: "/images/voile-ombrage/voile-ombrage-restaurant-lanternes.webp",
-    alt: "Trois voiles d'ombrage crème au-dessus d'une terrasse de restaurant au crépuscule, lanternes et oliviers.",
+    alt: "Trois voiles d’ombrage crème au-dessus d’une terrasse de restaurant au crépuscule, lanternes et oliviers.",
     width: 1536,
     height: 1024,
     objectPosition: "center center",
@@ -447,7 +447,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-piscine": {
     id: "voile-piscine",
     src: "/images/voile-ombrage/voile-ombrage-piscine-villa.webp",
-    alt: "Installation de voiles d'ombrage triangulaires crème au-dessus d'un espace détente avec piscine dans une villa.",
+    alt: "Installation de voiles d’ombrage triangulaires crème au-dessus d’un espace détente avec piscine dans une villa.",
     width: 1536,
     height: 1024,
     objectPosition: "center center",
@@ -457,17 +457,17 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-rooftop-hotel": {
     id: "voile-rooftop-hotel",
     src: "/images/voile-ombrage/voile-ombrage-rooftop-hotel.webp",
-    alt: "Trois voiles d'ombrage crème sur la terrasse d'un rooftop d'hôtel, fixations inox et poteaux acier anthracite.",
+    alt: "Trois voiles d’ombrage crème sur la terrasse d’un rooftop d’hôtel, fixations inox et poteaux acier anthracite.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
-    caption: "Rooftop d'hôtel, trois triangles.",
+    caption: "Rooftop d’hôtel, trois triangles.",
     variant: "voile",
   },
   "voile-patio": {
     id: "voile-patio",
     src: "/images/voile-ombrage/voile-ombrage-patio-riad.webp",
-    alt: "Deux voiles d'ombrage crème au-dessus d'un patio de riad avec fontaine en zellige et salon bas.",
+    alt: "Deux voiles d’ombrage crème au-dessus d’un patio de riad avec fontaine en zellige et salon bas.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
@@ -477,7 +477,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-terrasse-riad": {
     id: "voile-terrasse-riad",
     src: "/images/voile-ombrage/voile-ombrage-terrasse-riad.webp",
-    alt: "Voiles d'ombrage triangulaires crème superposées sur une terrasse de riad, mobilier et lanternes en laiton.",
+    alt: "Voiles d’ombrage triangulaires crème superposées sur une terrasse de riad, mobilier et lanternes en laiton.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
@@ -487,7 +487,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "voile-jardin": {
     id: "voile-jardin",
     src: "/images/voile-ombrage/voile-ombrage-jardin-patio.webp",
-    alt: "Trois voiles d'ombrage crème sur un patio de jardin avec bougainvillier, table et lanternes traditionnelles.",
+    alt: "Trois voiles d’ombrage crème sur un patio de jardin avec bougainvillier, table et lanternes traditionnelles.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
@@ -497,7 +497,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "abri-villa": {
     id: "abri-villa",
     src: "/images/abri-voiture/abri-voiture-villa.webp",
-    alt: "Abri voiture moderne en console anthracite avec couverture PVC claire dans l'allée d'une villa au Maroc.",
+    alt: "Abri voiture moderne en console anthracite avec couverture PVC claire dans l’allée d’une villa au Maroc.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
@@ -517,7 +517,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "abri-detail": {
     id: "abri-detail",
     src: "/images/abri-voiture/abri-voiture-detail-structure.webp",
-    alt: "Détail d'un abri voiture en console : poteaux acier anthracite cintrés et couverture PVC tendue sur une place de villa.",
+    alt: "Détail d’un abri voiture en console : poteaux acier anthracite cintrés et couverture PVC tendue sur une place de villa.",
     width: 1400,
     height: 1050,
     objectPosition: "center center",
@@ -527,11 +527,11 @@ export const images: Record<ImageId, ImageAsset> = {
   "abri-hotel": {
     id: "abri-hotel",
     src: "/images/abri-voiture/abri-voiture-hotel.webp",
-    alt: "Abri voiture en console blanc à couverture PVC pour parking d'hôtel au Maroc, trois véhicules ombragés.",
+    alt: "Abri voiture en console blanc à couverture PVC pour parking d’hôtel au Maroc, trois véhicules ombragés.",
     width: 1448,
     height: 1086,
     objectPosition: "center center",
-    caption: "Parking d'hôtel, modules blancs.",
+    caption: "Parking d’hôtel, modules blancs.",
     variant: "carport",
   },
   "abri-concession": {
@@ -547,11 +547,11 @@ export const images: Record<ImageId, ImageAsset> = {
   "abri-parking": {
     id: "abri-parking",
     src: "/images/abri-voiture/abri-voiture-parking-entreprise.webp",
-    alt: "Ombrière parking d'entreprise en console blanche avec couverture PVC, plusieurs véhicules alignés devant un immeuble.",
+    alt: "Ombrière parking d’entreprise en console blanche avec couverture PVC, plusieurs véhicules alignés devant un immeuble.",
     width: 1600,
     height: 900,
     objectPosition: "center center",
-    caption: "Parking d'entreprise, modules en ligne.",
+    caption: "Parking d’entreprise, modules en ligne.",
     variant: "carport",
   },
   "abri-clinique": {
@@ -577,7 +577,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-agadir": {
     id: "city-agadir",
     src: null,
-    alt: "Schéma d'intention d'une terrasse et d'un stationnement en contexte côtier, à Agadir.",
+    alt: "Schéma d’intention d’une terrasse et d’un stationnement en contexte côtier, à Agadir.",
     width: 1400,
     height: 900,
     objectPosition: "center center",
@@ -587,7 +587,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-marrakech": {
     id: "city-marrakech",
     src: null,
-    alt: "Schéma d'intention d'une terrasse fortement exposée, contexte Marrakech.",
+    alt: "Schéma d’intention d’une terrasse fortement exposée, contexte Marrakech.",
     width: 1400,
     height: 900,
     objectPosition: "center center",
@@ -597,7 +597,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-casablanca": {
     id: "city-casablanca",
     src: null,
-    alt: "Schéma d'intention d'un carport et d'une terrasse en contexte urbain, Casablanca.",
+    alt: "Schéma d’intention d’un carport et d’une terrasse en contexte urbain, Casablanca.",
     width: 1400,
     height: 900,
     objectPosition: "center center",
@@ -607,7 +607,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-rabat": {
     id: "city-rabat",
     src: null,
-    alt: "Schéma d'intention d'une terrasse résidentielle, contexte Rabat.",
+    alt: "Schéma d’intention d’une terrasse résidentielle, contexte Rabat.",
     width: 1400,
     height: 900,
     objectPosition: "center center",
@@ -617,7 +617,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-tanger": {
     id: "city-tanger",
     src: null,
-    alt: "Schéma d'intention d'une terrasse exposée au vent, contexte Tanger.",
+    alt: "Schéma d’intention d’une terrasse exposée au vent, contexte Tanger.",
     width: 1400,
     height: 900,
     objectPosition: "center center",
@@ -627,7 +627,7 @@ export const images: Record<ImageId, ImageAsset> = {
   "city-essaouira": {
     id: "city-essaouira",
     src: null,
-    alt: "Schéma d'intention d'un ombrage de terrasse en site très venté, contexte Essaouira.",
+    alt: "Schéma d’intention d’un ombrage de terrasse en site très venté, contexte Essaouira.",
     width: 1400,
     height: 900,
     objectPosition: "center center",

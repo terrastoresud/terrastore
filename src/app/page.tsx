@@ -69,7 +69,7 @@ const families: {
     href: "/voile-ombrage",
     n: "06",
     icon: "sail",
-    title: "Voiles d'ombrage",
+    title: "Voiles d’ombrage",
     text: "Toile tendue sur mesure pour terrasses, riads, rooftops et piscines. Ancrages muraux ou poteaux acier, fixations inox.",
     image: "voile",
   },

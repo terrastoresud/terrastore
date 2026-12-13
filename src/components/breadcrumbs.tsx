@@ -6,7 +6,7 @@ type Crumb = { name: string; href: string };
 export function Breadcrumbs({ items }: { items: Crumb[] }) {
   if (items.length === 0) return null;
   return (
-    <nav aria-label="Fil d'Ariane" className="text-sm text-muted">
+    <nav aria-label="Fil d’Ariane" className="text-sm text-muted">
       <ol className="flex flex-wrap items-baseline gap-y-1">
         {items.map((item, index) => {
           const last = index === items.length - 1;
