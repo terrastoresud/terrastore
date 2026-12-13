@@ -14,6 +14,11 @@ function track(name: string) {
 
 const typeSet = new Set<string>(projectTypes);
 
+/** Display label only: typographic apostrophe. The submitted value stays the raw project type. */
+function optionLabel(type: string): string {
+  return type.replace(/'/g, "\u2019");
+}
+
 const projetAliases: Record<string, (typeof projectTypes)[number]> = {
   "voile-ombrage": "Voile d'ombrage",
   voile: "Voile d'ombrage",
@@ -177,7 +182,7 @@ export function QuoteForm() {
           <option value="">Choisir</option>
           {projectTypes.map((type) => (
             <option key={type} value={type}>
-              {type}
+              {optionLabel(type)}
             </option>
           ))}
         </select>

@@ -147,3 +147,30 @@ test("store enrouleur extérieur: FAQ, JSON-LD and quote preset", async ({ page 
   await page.goto("/contact?projectType=store-enrouleur");
   await expect(page.locator("select").first()).toHaveValue("Store extérieur");
 });
+
+test("quote form shows ’ in labels but keeps raw values", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "desktop", "once");
+  await page.goto("/contact?projectType=voile-ombrage");
+  const select = page.locator("select").first();
+  await expect(select).toHaveValue("Voile d'ombrage");
+  const option = select.locator('option[value="Voile d\'ombrage"]');
+  await expect(option).toHaveText("Voile d’ombrage");
+});
+
+test("footer stores column and CTA band contacts", async ({ page }) => {
+  await page.goto("/store-zip");
+  const footer = page.locator("footer");
+  const stores = footer.locator("p", { hasText: /^Stores$/ }).locator("..").getByRole("link");
+  await expect(stores).toHaveText([
+    "Tous les stores",
+    "Stores extérieurs",
+    "Store banne",
+    "Store ZIP",
+    "Store enrouleur extérieur",
+    "Stores intérieurs",
+  ]);
+  const band = page.locator("section#devis, section[aria-labelledby='cta-final']").first();
+  await expect(band.locator('a[href^="tel:"]')).toHaveCount(1);
+  await expect(band.locator('a[href^="https://wa.me/"]')).toHaveCount(1);
+  await expect(band.locator('a[href^="mailto:"]')).toHaveCount(1);
+});
