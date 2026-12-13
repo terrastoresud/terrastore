@@ -128,3 +128,22 @@ test("critical pages have no serious accessibility violations", async ({ page },
     expect(serious, `${route} ${serious.map((item) => item.id).join(",")}`).toEqual([]);
   }
 });
+
+test("store enrouleur extérieur: FAQ, JSON-LD and quote preset", async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== "desktop", "once");
+  await page.goto("/store-enrouleur-exterieur");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Store enrouleur extérieur au Maroc");
+  const visible = await page.locator("#faq details").count();
+  const raw = await page.locator('script[type="application/ld+json"]').first().textContent();
+  const graph = JSON.parse(raw || "{}")["@graph"] as { "@type": string; mainEntity?: unknown[] }[];
+  const faq = graph.find((node) => node["@type"] === "FAQPage");
+  expect(visible).toBe(9);
+  expect(faq?.mainEntity?.length).toBe(visible);
+  for (const width of [360, 768, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow, `@${width}`).toBeLessThanOrEqual(1);
+  }
+  await page.goto("/contact?projectType=store-enrouleur");
+  await expect(page.locator("select").first()).toHaveValue("Store extérieur");
+});

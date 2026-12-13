@@ -23,6 +23,9 @@ const projetAliases: Record<string, (typeof projectTypes)[number]> = {
   parasol: "Parasol",
   pergola: "Pergola",
   "store-exterieur": "Store extérieur",
+  "store-enrouleur": "Store extérieur",
+  "store-enrouleur-exterieur": "Store extérieur",
+  "enrouleur-exterieur": "Store extérieur",
   "store-interieur": "Store intérieur",
 };
 

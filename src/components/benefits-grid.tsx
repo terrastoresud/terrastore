@@ -5,14 +5,16 @@ export function BenefitsGrid({
   title,
   lede,
   items,
+  id,
 }: {
+  id?: string;
   title: string;
   lede?: string;
   items: { icon: IconName; title: string; text: string }[];
 }) {
   if (!items.length) return null;
   return (
-    <section className="rise border-t border-line py-10 md:py-16" aria-labelledby="atouts-titre">
+    <section id={id} className="rise border-t border-line py-10 md:py-16" aria-labelledby="atouts-titre">
       <p className="index">
         <span className="rule" aria-hidden="true" />
         Atouts

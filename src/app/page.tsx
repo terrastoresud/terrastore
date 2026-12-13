@@ -54,7 +54,7 @@ const families: {
     n: "04",
     icon: "store",
     title: "Stores",
-    text: "Store banne et store ZIP dehors. Enrouleur, vénitien et jour-nuit dedans. Chaque famille a sa page.",
+    text: "Store banne, store ZIP et store enrouleur extérieur dehors. Vénitien, jour-nuit et enrouleur intérieur dedans. Chaque famille a sa page.",
     image: "home-store",
   },
   {
@@ -205,7 +205,7 @@ export default function HomePage() {
               <h3 className="mt-3 text-2xl font-medium">Extérieur</h3>
               <Media id="store-zip" plate className="mt-5" sizes="(min-width: 768px) 46vw, 100vw" />
               <p className="mt-4 leading-7 text-muted">
-                Le store banne projette l’ombre sur la terrasse. Le store ZIP descend devant le vitrage ou le côté d’une pergola, là où le soleil rase.
+                Le store banne projette l’ombre sur la terrasse. Le store ZIP et le store enrouleur extérieur descendent devant le vitrage ou le côté d’une pergola, là où le soleil rase.
               </p>
               <Link href="/stores-exterieurs" className="mt-3 inline-flex min-h-11 items-center underline underline-offset-4">
                 Stores extérieurs

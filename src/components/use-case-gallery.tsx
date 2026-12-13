@@ -15,7 +15,9 @@ export function UseCaseGallery({
   title,
   lede,
   items,
+  id,
 }: {
+  id?: string;
   title: string;
   lede?: string;
   items: GalleryEntry[];
@@ -111,7 +113,7 @@ export function UseCaseGallery({
   }
 
   return (
-    <section className="rise border-t border-line py-10 md:py-16" aria-labelledby={headingId}>
+    <section id={id} className="rise border-t border-line py-10 md:py-16" aria-labelledby={headingId}>
       <p className="index">
         <span className="rule" aria-hidden="true" />
         En images
@@ -138,11 +140,11 @@ export function UseCaseGallery({
             <li key={item.imageId} className="use-case-gallery-item">
               <button
                 type="button"
-                className="group block w-full text-left"
+                className="group relative block w-full text-left"
                 onClick={() => setOpenIndex(index)}
                 aria-haspopup="dialog"
-                aria-label={`Agrandir : ${image.alt}`}
               >
+                <span className="sr-only">Agrandir : </span>
                 <span className="frame plate relative block overflow-hidden aspect-[4/3]">
                   <Image
                     src={image.src}

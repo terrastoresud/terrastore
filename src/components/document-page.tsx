@@ -47,16 +47,33 @@ export function DocumentPage({ page, path }: { page: PageDoc; path: string }) {
   const ctaHref = page.ctaHref ?? "/contact";
   const ctaLabel = page.ctaLabel ?? "Demander une étude";
   const tel = page.heroContactLinks ? phoneHref() : null;
+  const service = page.serviceType.toLowerCase();
+  const article = /^(voile|pergola|couverture|toile|ombrière)/.test(service) ? "une" : "un";
   const whatsapp = page.heroContactLinks
-    ? whatsappHref(`Bonjour Terrastore, je souhaite un devis pour une ${page.serviceType.toLowerCase()}.`)
+    ? whatsappHref(`Bonjour Terrastore, je souhaite un devis pour ${article} ${service}.`)
     : null;
+  const anchors = page.anchors ?? {};
+  const splitAt = page.galleryAfterSection
+    ? page.sections.findIndex((section) => section.id === page.galleryAfterSection) + 1
+    : 0;
+  const sectionsBefore = splitAt > 0 ? page.sections.slice(0, splitAt) : page.sections;
+  const sectionsAfter = splitAt > 0 ? page.sections.slice(splitAt) : [];
+  const gallery = page.gallery?.length ? (
+    <UseCaseGallery
+      id={anchors.gallery}
+      title={page.galleryTitle ?? "Usages et lieux"}
+      lede={page.galleryLede}
+      items={page.gallery}
+    />
+  ) : null;
+  const galleryPlacement = splitAt > 0 ? "split" : page.galleryAfterSections ? "after" : "before";
 
   return (
     <>
       <JsonLd data={graph(nodes)} />
       <article className="mx-auto max-w-[1200px] px-5 pt-8 pb-16 sm:px-8 lg:px-10">
         <Breadcrumbs items={crumbs} />
-        <header className="mt-8 lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-16 lg:gap-y-6">
+        <header id={anchors.hero} className="mt-8 lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-16 lg:gap-y-6">
           <div className={page.imageId ? "lg:col-span-6" : "lg:col-span-8"}>
             <p className="index">
               <span className="rule" aria-hidden="true" />
@@ -112,31 +129,21 @@ export function DocumentPage({ page, path }: { page: PageDoc; path: string }) {
         </header>
         {page.benefits?.length ? (
           <BenefitsGrid
+            id={anchors.benefits}
             title={page.benefitsTitle ?? "Les points forts"}
             lede={page.benefitsLede}
             items={page.benefits}
           />
         ) : null}
         {page.figures?.length ? <SolutionFigures title={page.figuresTitle ?? "En images"} items={page.figures} /> : null}
-        {!page.galleryAfterSections && page.gallery?.length ? (
-          <UseCaseGallery
-            title={page.galleryTitle ?? "Usages et lieux"}
-            lede={page.galleryLede}
-            items={page.gallery}
-          />
-        ) : null}
+        {galleryPlacement === "before" ? gallery : null}
         <div className={page.benefits?.length || page.gallery?.length ? "mt-0" : "mt-12 md:mt-16"}>
-          <Sections sections={page.sections} />
+          <Sections sections={sectionsBefore} />
         </div>
-        {page.galleryAfterSections && page.gallery?.length ? (
-          <UseCaseGallery
-            title={page.galleryTitle ?? "Usages et lieux"}
-            lede={page.galleryLede}
-            items={page.gallery}
-          />
-        ) : null}
+        {galleryPlacement !== "before" ? gallery : null}
+        {sectionsAfter.length ? <Sections sections={sectionsAfter} start={sectionsBefore.length} /> : null}
         {page.faqs?.length ? (
-          <section className="border-t border-line py-12 md:py-16" aria-labelledby="faq-titre">
+          <section id={anchors.faq} className="border-t border-line py-12 md:py-16" aria-labelledby="faq-titre">
             <h2 id="faq-titre" className="text-[1.7rem] leading-[1.15] font-medium md:text-4xl">
               Questions fréquentes
             </h2>
@@ -145,10 +152,11 @@ export function DocumentPage({ page, path }: { page: PageDoc; path: string }) {
             </div>
           </section>
         ) : null}
-        <RelatedLinks items={page.related} />
+        <RelatedLinks id={anchors.related} items={page.related} />
       </article>
       {page.kind !== "legal" ? (
         <CtaBand
+          id={anchors.cta}
           contact={false}
           title={page.ctaTitle}
           text={page.ctaText}

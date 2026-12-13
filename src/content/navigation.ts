@@ -35,6 +35,7 @@ export const solutionGroups: { title: string; links: NavLink[] }[] = [
       { href: "/stores-exterieurs", label: "Stores extérieurs" },
       { href: "/store-banne", label: "Store banne" },
       { href: "/store-zip", label: "Store ZIP" },
+      { href: "/store-enrouleur-exterieur", label: "Store enrouleur extérieur" },
       { href: "/stores-interieurs", label: "Stores intérieurs" },
     ],
   },

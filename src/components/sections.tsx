@@ -57,6 +57,9 @@ function Block({ block }: { block: ContentBlock }) {
     );
   }
   if (block.type === "comparison") return <ComparisonTable table={block} />;
+  if (block.type === "fineprint") {
+    return <p className="measure text-sm leading-6 text-muted">{frTypo(block.text)}</p>;
+  }
   if (block.type === "note") {
     return (
       <aside className="border-l border-mark pl-5">
@@ -108,14 +111,14 @@ function SectionBody({ section }: { section: PageSection }) {
   );
 }
 
-export function Sections({ sections }: { sections: PageSection[] }) {
+export function Sections({ sections, start = 0 }: { sections: PageSection[]; start?: number }) {
   return (
     <div>
       {sections.map((section, index) => (
         <section key={section.id} aria-labelledby={section.id} className="rise border-t border-line py-12 md:py-16">
           <p className="index">
             <span className="rule" aria-hidden="true" />
-            {String(index + 1).padStart(2, "0")}
+            {String(start + index + 1).padStart(2, "0")}
           </p>
           <h2 id={section.id} className="mt-4 max-w-[22ch] text-[1.7rem] leading-[1.15] font-medium md:text-4xl">
             {frTypo(section.heading)}

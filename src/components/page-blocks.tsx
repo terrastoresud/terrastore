@@ -17,7 +17,7 @@ export function SolutionFigures({ title, items }: { title: string; items: Figure
           <li key={`${item.href}-${item.imageId}`}>
             <Link href={item.href} className="group block">
               <p className="mb-3 text-sm font-medium tracking-wide underline-offset-4 group-hover:underline">{frTypo(item.label)}</p>
-              <Media id={item.imageId} sizes="(min-width: 1024px) 360px, (min-width: 640px) 46vw, 100vw" />
+              <Media id={item.imageId} caption={item.caption} sizes="(min-width: 1024px) 360px, (min-width: 640px) 46vw, 100vw" />
             </Link>
           </li>
         ))}
@@ -28,10 +28,18 @@ export function SolutionFigures({ title, items }: { title: string; items: Figure
 
 export { MobileCta } from "@/components/mobile-cta";
 
-export function RelatedLinks({ items, title = "Pour aller plus loin" }: { items: RelatedLink[]; title?: string }) {
+export function RelatedLinks({
+  items,
+  title = "Pour aller plus loin",
+  id,
+}: {
+  items: RelatedLink[];
+  title?: string;
+  id?: string;
+}) {
   if (!items.length) return null;
   return (
-    <section className="border-t border-line pt-10 md:pt-14" aria-labelledby="liens-utiles">
+    <section id={id} className="border-t border-line pt-10 md:pt-14" aria-labelledby="liens-utiles">
       <h2 id="liens-utiles" className="text-[1.7rem] leading-[1.15] font-medium md:text-4xl">
         {title}
       </h2>
@@ -55,19 +63,21 @@ export function CtaBand({
   contact = true,
   studyHref = "/contact",
   studyLabel = "Étudier mon projet",
+  id,
 }: {
   title: string;
   text: string;
   contact?: boolean;
   studyHref?: string;
   studyLabel?: string;
+  id?: string;
 }) {
   const tel = contact ? phoneHref() : null;
   const mail = contact ? mailtoHref() : null;
   const whatsapp = contact ? whatsappHref("Bonjour Terrastore, je souhaite étudier un projet.") : null;
 
   return (
-    <section className="band relative overflow-hidden bg-ink text-inverse" aria-labelledby="cta-final">
+    <section id={id} className="band relative overflow-hidden bg-ink text-inverse" aria-labelledby="cta-final">
       <div className="relative mx-auto flex max-w-[1200px] flex-col gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-end md:justify-between md:py-16 lg:px-10">
         <div>
           <h2 id="cta-final" className="max-w-[16ch] text-[1.7rem] leading-[1.15] font-medium md:text-4xl">

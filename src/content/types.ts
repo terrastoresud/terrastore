@@ -5,7 +5,11 @@ export type Inline = string | { label: string; href: string };
 
 export type Comparison = {
   type: "comparison";
-  caption: string;
+  /** Visible caption. When omitted, `ariaLabel` names the table for assistive tech. */
+  caption?: string;
+  ariaLabel?: string;
+  /** Header of the first (row label) column. Defaults to « Critère ». */
+  rowHeader?: string;
   columns: string[];
   rows: { label: string; cells: string[] }[];
 };
@@ -17,6 +21,7 @@ export type ContentBlock =
   | { type: "bullets"; items: string[] }
   | Comparison
   | { type: "note"; title: string; text: string }
+  | { type: "fineprint"; text: string }
   | { type: "steps"; items: { title: string; text: string }[] };
 
 export type PageSection = {
@@ -32,6 +37,8 @@ export type FigureLink = {
   imageId: ImageId;
   href: string;
   label: string;
+  /** Overrides the image's default caption on this card. */
+  caption?: string;
 };
 
 export type Faq = { question: string; answer: string };
@@ -71,6 +78,10 @@ export type PageDoc = {
   galleryLede?: string;
   /** When true, gallery renders after the prose sections (editorial flow). */
   galleryAfterSections?: boolean;
+  /** Renders the gallery right after the section with this id (editorial flow). */
+  galleryAfterSection?: string;
+  /** Optional anchor ids for the fixed page blocks. */
+  anchors?: { hero?: string; benefits?: string; gallery?: string; faq?: string; related?: string; cta?: string };
   sections: PageSection[];
   faqs?: Faq[];
   related: RelatedLink[];

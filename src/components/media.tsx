@@ -8,14 +8,18 @@ export function Media({
   plate = false,
   sizes = "(min-width: 1024px) 720px, 100vw",
   className = "",
+  caption,
 }: {
   id: ImageId;
   priority?: boolean;
   plate?: boolean;
   sizes?: string;
   className?: string;
+  /** Overrides the image's default caption. */
+  caption?: string;
 }) {
   const image = imageAsset(id);
+  const figcaption = caption ?? image.caption;
   if (image.src) {
     return (
       <figure className={className ? `min-w-0 ${className}` : "min-w-0"}>
@@ -32,8 +36,8 @@ export function Media({
             style={{ objectPosition: image.objectPosition }}
           />
         </div>
-        {image.caption ? (
-          <figcaption className="px-1 py-3 text-[0.82rem] leading-5 tracking-wide text-muted">{image.caption}</figcaption>
+        {figcaption ? (
+          <figcaption className="px-1 py-3 text-[0.82rem] leading-5 tracking-wide text-muted">{figcaption}</figcaption>
         ) : null}
       </figure>
     );
