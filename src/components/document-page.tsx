@@ -157,7 +157,6 @@ export function DocumentPage({ page, path }: { page: PageDoc; path: string }) {
       {page.kind !== "legal" ? (
         <CtaBand
           id={anchors.cta}
-          contact={false}
           title={page.ctaTitle}
           text={page.ctaText}
           studyHref={page.ctaHref ?? "/contact"}
@@ -213,7 +212,6 @@ export function GuideArticle({
         <RelatedLinks items={guide.related} />
       </article>
       <CtaBand
-        contact={false}
         title="Étudier ce choix sur votre lieu"
         text="Le guide pose les questions. La configuration se décide avec l’exposition, les cotes et l’architecture déjà là."
       />

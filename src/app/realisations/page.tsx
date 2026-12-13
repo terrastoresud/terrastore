@@ -41,7 +41,6 @@ export default function ProjectsPage() {
       )}
     </div>
     <CtaBand
-      contact={false}
       title="Parlons de votre projet"
       text="Ville, photos, usage. Nous revenons vers vous pour préciser la configuration, sans vous demander un dossier complet."
     />

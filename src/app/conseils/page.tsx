@@ -42,7 +42,6 @@ export default function GuidesPage() {
         </ul>
       </div>
       <CtaBand
-        contact={false}
         title="Un choix se confirme sur place"
         text="Ces guides préparent la conversation. L’étude part de la ville, de photos et du lieu."
       />
