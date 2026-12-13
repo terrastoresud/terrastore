@@ -340,10 +340,14 @@ export const storePages: PageDoc[] = [
       { icon: "tools", title: "Manuel ou motorisé", text: "Manivelle, moteur radio ou capteurs de vent et de soleil : la commande suit l’usage." },
     ],
     galleryAfterSection: "etapes",
-    galleryTitle: "Une terrasse, quatre angles",
-    galleryLede: "La même terrasse vue de loin, de près, depuis le séjour et en perspective. Cliquez pour agrandir.",
+    galleryTitle: "Deux villas, huit vues",
+    galleryLede: "De loin, côté piscine, au plus près du coffre et depuis le séjour. Cliquez pour agrandir.",
     gallery: [
-      { imageId: "store-enrouleur-hero", category: "Villas & terrasses" },
+      { imageId: "store-enrouleur-hero", category: "Villas & piscines" },
+      { imageId: "store-enrouleur-piscine", category: "Terrasse & piscine" },
+      { imageId: "store-enrouleur-detail", category: "Coffre & coulisses" },
+      { imageId: "store-enrouleur-salon", category: "Vue de l’intérieur" },
+      { imageId: "store-enrouleur-terrasse", category: "Villas & terrasses" },
       { imageId: "store-enrouleur-coffre", category: "Coffre & coulisses" },
       { imageId: "store-enrouleur-interieur", category: "Vue de l’intérieur" },
       { imageId: "store-enrouleur-facade", category: "Façade en perspective" },
@@ -397,7 +401,7 @@ export const storePages: PageDoc[] = [
       {
         id: "principe",
         heading: "Une toile qui descend devant la baie",
-        imageId: "store-enrouleur-coffre",
+        imageId: "store-enrouleur-detail",
         layout: "split",
         blocks: [
           {
@@ -430,6 +434,7 @@ export const storePages: PageDoc[] = [
       {
         id: "toiles",
         heading: "Toile screen ou occultante",
+        imageId: "store-enrouleur-salon",
         blocks: [
           { type: "paragraphs", items: [["Le tissu règle la vue, la lumière et la chaleur. Trois familles couvrent presque tous les cas."]] },
           {
