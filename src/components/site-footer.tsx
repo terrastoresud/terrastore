@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BrandLogo } from "@/components/brand-logo";
 import { Icon } from "@/components/icon";
 import { SocialLinks } from "@/components/social-links";
-import { cities, footerGuides, footerSolutions } from "@/content/navigation";
+import { cities, footerGuides, footerSolutions, footerStores } from "@/content/navigation";
 import { formatAddress, mailtoHref, mapHref, phoneHref, siteConfig, whatsappHref } from "@/lib/site-config";
 
 function Column({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) {
@@ -60,7 +60,7 @@ export function SiteFooter() {
 
       <div className="colophon-sheet border-t border-line">
         <div className="mx-auto grid min-w-0 max-w-[1200px] gap-10 px-5 py-12 sm:px-8 sm:grid-cols-2 lg:grid-cols-12 lg:gap-12 lg:px-10 lg:py-16">
-          <div className="sm:col-span-2 lg:col-span-4">
+          <div className="sm:col-span-2 lg:col-span-3">
             <Link href="/" aria-label="Terrastore, accueil" className="inline-flex">
               <BrandLogo className="h-16 w-auto" />
             </Link>
@@ -82,7 +82,18 @@ export function SiteFooter() {
               ))}
             </ul>
           </Column>
-          <Column title="Entreprise" className="lg:col-span-3">
+          <Column title="Stores" className="lg:col-span-2">
+            <ul className="mt-4 space-y-1">
+              {footerStores.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="inline-flex min-h-11 items-center text-sm hover:underline">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Column>
+          <Column title="Entreprise" className="lg:col-span-2">
             <ul className="mt-4 space-y-1">
               {footerGuides.map((item) => (
                 <li key={item.href}>

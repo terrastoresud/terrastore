@@ -59,6 +59,9 @@ export const footerSolutions: NavLink[] = [
   { href: "/voile-ombrage", label: "Voile d’ombrage" },
 ];
 
+/** Footer « Stores » column: same links and order as the Stores menu group. */
+export const footerStores: NavLink[] = solutionGroups.find((group) => group.title === "Stores")?.links ?? [];
+
 export const footerGuides: NavLink[] = [
   { href: "/conseils", label: "Guides" },
   { href: "/professionnels", label: "Professionnels" },
